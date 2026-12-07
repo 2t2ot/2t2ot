@@ -19,7 +19,6 @@ I hunt vulnerabilities in the tools agents use — MCP servers, connectors, and 
 |---|---|---|---|
 | [GHSA-j93f-6rqx-x7j7](https://github.com/langchain4j/langchain4j/security/advisories/GHSA-j93f-6rqx-x7j7) | LangChain4j | Moderate 6.5 (High ask) | Weaviate, Vespa and Couchbase embedding stores silently ignore `EmbeddingSearchRequest.filter()` — cross-tenant read through `search()` on 1.24.1/main. |
 | [GHSA-vg7r-vc6j-j79p](https://github.com/langchain4j/langchain4j/security/advisories/GHSA-vg7r-vc6j-j79p) | LangChain4j | Moderate 6.5 | Azure AI Search store evaluates numeric ordering filters lexically — `clearance > 10` admits clearance 2 and 9. |
-| [GHSA-h97c-phj3-rq7g](https://github.com/panva/node-oidc-provider/security/advisories/GHSA-h97c-phj3-rq7g) | node-oidc-provider | **High 8.6** | Dynamic client registration SSRF via proxied metadata fetch, plus a redirect-hop twin. |
 | [GHSA-8582-8qjm-5355](https://github.com/MervinPraison/PraisonAI/security/advisories/GHSA-8582-8qjm-5355) | PraisonAI | **Critical 9.6** | MCP/agent security finding (details embargoed until publication). |
 | [GHSA-p92q-ff48-3gj3](https://github.com/modelcontextprotocol/python-sdk/security/advisories/GHSA-p92q-ff48-3gj3) | Python MCP SDK | **Critical 9.8** | MCP transport security finding (details embargoed until publication). |
 | [GHSA-ff2v-jvrf-3c64](https://github.com/crewAIInc/crewAI/security/advisories/GHSA-ff2v-jvrf-3c64) | CrewAI | **Critical 9.6** | Agent-framework security finding (details embargoed until publication). |
