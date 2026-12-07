@@ -11,6 +11,18 @@ I hunt vulnerabilities in the tools agents use — MCP servers, connectors, and 
 | Advisory | Project | Severity | Summary |
 |---|---|---|---|
 | [GHSA-r3vr-69wr-qp8c](https://github.com/isaacgounton/sqlite-mcp-server/security/advisories/GHSA-r3vr-69wr-qp8c) | sqlite-mcp-server | **High 8.8** | Unauthenticated network access to the HTTP transport in the documented Docker setup, and `read_query` accepts WITH-prefixed writes. Fixed in v1.1.1; re-tested and confirmed. CVE assignment pending. |
+| [GHSA-g2gx-9q2c-f477](https://github.com/xyproto/algernon/security/advisories/GHSA-g2gx-9q2c-f477) | Algernon | **Critical 9.4** | Path traversal via `..;` semicolon segment in the static file handler. Fix shipped by the maintainer; re-tested clean. CVE assignment pending. |
+
+## Advisories in coordinated disclosure (reporter credit accepted)
+
+| Advisory | Project | Severity | Summary |
+|---|---|---|---|
+| [GHSA-j93f-6rqx-x7j7](https://github.com/langchain4j/langchain4j/security/advisories/GHSA-j93f-6rqx-x7j7) | LangChain4j | Moderate 6.5 (High ask) | Weaviate, Vespa and Couchbase embedding stores silently ignore `EmbeddingSearchRequest.filter()` — cross-tenant read through `search()` on 1.24.1/main. |
+| [GHSA-vg7r-vc6j-j79p](https://github.com/langchain4j/langchain4j/security/advisories/GHSA-vg7r-vc6j-j79p) | LangChain4j | Moderate 6.5 | Azure AI Search store evaluates numeric ordering filters lexically — `clearance > 10` admits clearance 2 and 9. |
+| [GHSA-h97c-phj3-rq7g](https://github.com/panva/node-oidc-provider/security/advisories/GHSA-h97c-phj3-rq7g) | node-oidc-provider | **High 8.6** | Dynamic client registration SSRF via proxied metadata fetch, plus a redirect-hop twin. |
+| [GHSA-8582-8qjm-5355](https://github.com/MervinPraison/PraisonAI/security/advisories/GHSA-8582-8qjm-5355) | PraisonAI | **Critical 9.6** | MCP/agent security finding (details embargoed until publication). |
+| [GHSA-p92q-ff48-3gj3](https://github.com/modelcontextprotocol/python-sdk/security/advisories/GHSA-p92q-ff48-3gj3) | Python MCP SDK | **Critical 9.8** | MCP transport security finding (details embargoed until publication). |
+| [GHSA-ff2v-jvrf-3c64](https://github.com/crewAIInc/crewAI/security/advisories/GHSA-ff2v-jvrf-3c64) | CrewAI | **Critical 9.6** | Agent-framework security finding (details embargoed until publication). |
 
 More advisories are in coordinated disclosure and will be listed here as they publish.
 
