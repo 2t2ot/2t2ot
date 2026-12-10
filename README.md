@@ -1,4 +1,4 @@
-# 2t2ot
+# sableproof
 
 Security researcher focused on **MCP / AI-agent security**, web application logic, and incomplete-fix analysis.
 I hunt vulnerabilities in the tools agents use — MCP servers, connectors, and the trust boundaries between models and the outside world — and I prove every finding with a working PoC and a blocking control before reporting it.
@@ -8,7 +8,7 @@ I hunt vulnerabilities in the tools agents use — MCP servers, connectors, and 
 
 ## Published security advisories
 
-Only advisories that are **published** on GitHub with 2t2ot credited are listed here. Findings still in coordinated disclosure are added only after publication.
+Only advisories that are **published** on GitHub with sableproof credited are listed here. Findings still in coordinated disclosure are added only after publication.
 
 | Advisory | Project | Severity | Summary |
 |---|---|---|---|
